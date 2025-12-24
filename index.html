@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Asmuc — AI / Full-Stack Developer</title>
+  <meta name="description" content="Portfolio prototype for Asmuc — AI / Full-Stack Developer. Mock projects and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="layout">
+    <header class="hero" id="top">
+      <div class="hero-inner">
+        <h1 class="name">Asmuc</h1>
+        <p class="title">AI / Full‑Stack Developer</p>
+        <p class="tagline">Building simple, practical AI-powered apps and delightful web experiences.</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <button id="toggleTheme" class="btn ghost" title="Toggle theme">Toggle theme</button>
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="card section">
+      <h2>About</h2>
+      <p>
+        Hi — I’m Asmuc. I design and build AI-assisted web apps and prototypes. I enjoy turning research ideas into usable tools,
+        focusing on clarity, accessibility, and clean code. This is a mock portfolio to show structure and style.
+      </p>
+    </section>
+
+    <section id="projects" class="card section">
+      <h2>Projects</h2>
+      <p class="muted">Mock projects to demonstrate layout and presentation.</p>
+
+      <div class="grid projects-grid" id="projectsGrid">
+        <article class="project-card">
+          <div class="project-media" aria-hidden="true">
+            <svg width="100%" height="100%" viewBox="0 0 400 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
+              <rect width="100%" height="100%" fill="url(#g1)"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#013" font-size="20">Project A — AI Chat</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Project A — AI Chat</h3>
+            <p class="muted">A simple conversational assistant demo that summarizes and answers user queries using mock AI.</p>
+            <div class="project-meta">
+              <span class="chip">React</span>
+              <span class="chip">Node</span>
+              <a class="link" href="#" onclick="event.preventDefault()">Live</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-media" aria-hidden="true">
+            <svg viewBox="0 0 400 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#fbcfe8"/><stop offset="1" stop-color="#fda4af"/></linearGradient></defs>
+              <rect width="100%" height="100%" fill="url(#g2)"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#421" font-size="20">Project B — Portfolio AI</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Project B — Portfolio AI</h3>
+            <p class="muted">Generates portfolio content from prompts and sample data (mock demo).</p>
+            <div class="project-meta">
+              <span class="chip">Python</span>
+              <span class="chip">Flask</span>
+              <a class="link" href="#" onclick="event.preventDefault()">Repo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-media" aria-hidden="true">
+            <svg viewBox="0 0 400 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g3" x1="0" x2="1"><stop offset="0" stop-color="#bbf7d0"/><stop offset="1" stop-color="#86efac"/></linearGradient></defs>
+              <rect width="100%" height="100%" fill="url(#g3)"/>
+              <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#053" font-size="20">Project C — Image Tool</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Project C — Image Tool</h3>
+            <p class="muted">A mock image-processing tool showcasing batch transforms and previews.</p>
+            <div class="project-meta">
+              <span class="chip">Go</span>
+              <span class="chip">API</span>
+              <a class="link" href="#" onclick="event.preventDefault()">Demo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card section">
+      <h2>Contact</h2>
+      <p class="muted">Want to collaborate? Reach out or connect on socials.</p>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Email</strong></p>
+          <p>
+            <button id="copyEmail" class="link-btn" aria-label="Copy email">asmuc@example.com</button>
+            <span id="copyStatus" class="muted small"></span>
+          </p>
+        </div>
+        <div>
+          <p><strong>Social</strong></p>
+          <p>
+            <a class="link" href="#" onclick="event.preventDefault()">Twitter</a> ·
+            <a class="link" href="#" onclick="event.preventDefault()">GitHub</a> ·
+            <a class="link" href="#" onclick="event.preventDefault()">LinkedIn</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer muted">
+      <p>Prototype — made with ♥ by Asmuc. <a class="link" href="#top">Back to top</a></p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

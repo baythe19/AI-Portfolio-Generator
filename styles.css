@@ -1,0 +1,148 @@
+/* Simple centered portfolio prototype */
+/* Fonts: Inter */
+/* Colors: light theme with teal accent */
+
+:root{
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #031321;
+  --muted: #4b5563;
+  --accent: #06b6d4; /* teal */
+  --accent-600: #0ea5b7;
+  --radius: 12px;
+  --container: 1100px;
+  --gap: 20px;
+  --shadow: 0 6px 18px rgba(2,6,23,0.06);
+  color-scheme: light;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+  padding:32px 20px;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  font-size:16px;
+}
+
+/* Layout container */
+.layout{
+  width:100%;
+  max-width:var(--container);
+}
+
+/* Hero */
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:56px 24px;
+  margin-bottom:20px;
+  text-align:center;
+}
+.hero-inner{max-width:820px}
+.name{
+  font-size:48px;
+  margin:0;
+  letter-spacing:-0.6px;
+  font-weight:700;
+}
+.title{
+  margin:8px 0 0;
+  font-weight:600;
+  color:var(--accent-600);
+}
+.tagline{
+  margin:14px 0 20px;
+  color:var(--muted);
+}
+
+/* buttons */
+.btn{
+  display:inline-block;
+  padding:10px 16px;
+  border-radius:10px;
+  border:0;
+  background:transparent;
+  cursor:pointer;
+  font-weight:600;
+  text-decoration:none;
+}
+.btn.primary{
+  background:linear-gradient(90deg,var(--accent),var(--accent-600));
+  color:white;
+  box-shadow:0 6px 16px rgba(6,182,212,0.15);
+}
+.btn.ghost{
+  border:1px solid rgba(3,19,33,0.06);
+  color:var(--text);
+  margin-left:10px;
+}
+
+/* Card sections */
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:22px;
+  box-shadow:var(--shadow);
+  margin-bottom:18px;
+}
+.section h2{margin:0 0 8px 0}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+
+/* Projects grid */
+.grid{display:grid;gap:var(--gap)}
+.projects-grid{
+  grid-template-columns:repeat( auto-fit, minmax(240px, 1fr) );
+  margin-top:12px;
+}
+.project-card{
+  display:flex;
+  flex-direction:column;
+  border-radius:10px;
+  overflow:hidden;
+  background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.96));
+  box-shadow:0 4px 12px rgba(2,6,23,0.06);
+  min-height:220px;
+}
+.project-media{height:120px; width:100%; display:block}
+.project-body{padding:14px; display:flex; flex-direction:column; gap:10px}
+.project-meta{margin-top:auto; display:flex; gap:8px; align-items:center}
+.chip{
+  background:#eef2f7;
+  padding:6px 8px;
+  border-radius:999px;
+  font-size:13px;
+  color:var(--muted);
+}
+.link{color:var(--accent-600); text-decoration:none; font-weight:600}
+
+/* Contact */
+.contact-grid{display:flex;flex-wrap:wrap;gap:20px}
+.link-btn{
+  border:0;
+  background:transparent;
+  color:var(--accent-600);
+  font-weight:600;
+  cursor:pointer;
+  padding:0;
+}
+
+/* Footer */
+.footer{margin-top:12px; text-align:center; color:var(--muted); font-size:14px}
+
+/* Responsive tweaks */
+@media (max-width:700px){
+  .name{font-size:36px}
+  body{padding:20px}
+  .hero{padding:32px 12px}
+}
